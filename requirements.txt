@@ -1,0 +1,11 @@
+kafka-python
+redis
+fastapi
+uvicorn[standard]
+pandas
+pydantic
+lightgbm
+scikit-learn
+joblib
+pyarrow
+httpx

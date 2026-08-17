@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+
+# Large raw / derived data files (re-creatable via enrich_dataset.py / train_model.py)
+Synthetic_Financial_datasets_log.csv
+Synthetic_Financial_datasets_log.csv.zip
+enriched_transactions.parquet
+
+# Intermediate feature store (rebuilt by train_model.py replay)
+models/features.parquet
+
+# Local run logs
+*.log
+fraud.db
